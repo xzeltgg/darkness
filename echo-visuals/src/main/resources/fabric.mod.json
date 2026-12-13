@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "echovisuals",
+  "version": "${version}",
+  "name": "DARKNESS",
+  "description": "Client-side visual mod: HUD elements, particle effects, zoom and a click menu.",
+  "authors": [],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "dev.echovisuals.EchoVisualsClient"
+    ]
+  },
+  "mixins": [
+    {
+      "config": "echovisuals.mixins.json",
+      "environment": "client"
+    }
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

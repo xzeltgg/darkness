@@ -15,7 +15,7 @@ import org.slf4j.Logger;
 
 public final class EchoVisualsClient implements ClientModInitializer {
     public static final Logger LOGGER = LogUtils.getLogger();
-    private static KeyBinding menuKey;
+    public static KeyBinding menuKey;
 
     @Override
     public void onInitializeClient() {

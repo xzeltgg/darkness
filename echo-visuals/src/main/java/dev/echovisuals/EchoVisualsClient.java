@@ -16,6 +16,7 @@ import org.slf4j.Logger;
 public final class EchoVisualsClient implements ClientModInitializer {
     public static final Logger LOGGER = LogUtils.getLogger();
     public static KeyBinding menuKey;
+    public static KeyBinding zoomKey;
 
     @Override
     public void onInitializeClient() {
@@ -25,6 +26,13 @@ public final class EchoVisualsClient implements ClientModInitializer {
                 "key.darkness.open_menu",
                 InputUtil.Type.KEYSYM,
                 GLFW.GLFW_KEY_RIGHT_SHIFT,
+                "key.categories.misc"
+        ));
+
+        zoomKey = KeyBindingHelper.registerKeyBinding(new KeyBinding(
+                "key.darkness.zoom",
+                InputUtil.Type.KEYSYM,
+                GLFW.GLFW_KEY_C,
                 "key.categories.misc"
         ));
 

@@ -1,6 +1,6 @@
 package dev.echovisuals.gui;
 
-import dev.echovisuals.DARKNESSClient;
+import dev.echovisuals.EchoVisualsClient;
 import dev.echovisuals.config.ConfigManager;
 import dev.echovisuals.feature.Category;
 import dev.echovisuals.feature.Feature;
@@ -313,7 +313,7 @@ public class ClickGuiScreen extends Screen {
 
     @Override
     public boolean keyPressed(int keyCode, int scanCode, int modifiers) {
-        if (DARKNESSClient.menuKey != null && DARKNESSClient.menuKey.matchesKey(keyCode, scanCode)) {
+        if (EchoVisualsClient.menuKey != null && EchoVisualsClient.menuKey.matchesKey(keyCode, scanCode)) {
             close();
             return true;
         }
